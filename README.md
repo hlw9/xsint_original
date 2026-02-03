@@ -7,6 +7,9 @@ I'm open to contributions.
 Hi, I'm currently working on updating and revamping my tool. I'm actually working on a whole different UI experience. Anyways i'll be posting the new repo when 
 I believe its atleast a prototype.
 
+link to new tool:
+https://github.com/memorypudding/kiss
+
 ## Installation
 ```shell
 git clone https://github.com/memorypudding/xsint && cd xsint
