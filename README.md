@@ -8,7 +8,7 @@ Hi, I'm currently working on updating and revamping my tool. I'm actually workin
 I believe its atleast a prototype.
 
 link to new tool:
-https://github.com/memorypudding/kiss
+https://github.com/memorypudding/xsint
 
 ## Installation
 ```shell
