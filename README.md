@@ -8,7 +8,8 @@ Hi, I'm currently on a new OSINT tool similar to osint.industries but fully open
 I will be putting the tool up soon and will post the link here and the repo here on my github.
 
 Thank you very much.
-- Hollow
+
+\- Hollow
 
 
 ## Installation
